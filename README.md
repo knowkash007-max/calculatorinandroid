@@ -207,7 +207,8 @@ public class MainActivity extends AppCompatActivity {
 ```
 ### output
 
-<img width="1920" height="1080" alt="Screenshot (159)" src="https://github.com/user-attachments/assets/0a359462-4d76-4258-9f86-b7d8451c88f4" />
+<img width="1723" height="913" alt="image" src="https://github.com/user-attachments/assets/50c74eda-8bc4-4bf0-bd77-95b62ccf7a0c" />
+
 
 ## RESULT
 Thus a Simple Android Application create a simple calculator using Android Studio is developed and executed successfully.
